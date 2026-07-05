@@ -1,0 +1,103 @@
+[
+  {
+    "id": "admin-1",
+    "name": "Admin",
+    "email": "admin@ecochoice.com",
+    "password_hash": "scrypt:32768:8:1$YGakxZ08paX1mjp3$edadba6eb653d794f522d9d7816128df24cd925940c018226773f1c78d2dbfc028d07dbfac7a9f9e1d67021090c08860a5282cc999edec3dbfdd540f007176f9",
+    "role": "admin",
+    "created_at": "2026-03-12T18:27:27.483805"
+  },
+  {
+    "id": "user-1773320247745",
+    "name": "Sakshi",
+    "email": "sakshidodal1008@gmail.com",
+    "password_hash": "scrypt:32768:8:1$iZMVycIbN7hKHIi3$2fafe215dfa92bff8e84a225bbf1c22f8488f5ab8481db7239d0c69268bd8235cefd8effc3aaaaf29c20f7138885be4d41fe3b864614a2f33046e6257ba6db4e",
+    "role": "admin",
+    "created_at": "2026-03-12T18:27:27.745517"
+  },
+  {
+    "id": "user-1773322028792",
+    "name": "Tanmay",
+    "email": "tanmay123@gmail.com",
+    "password_hash": "scrypt:32768:8:1$NXbsLMo1u23bqW6y$c57d1e8860e6a11ce47ef69614dc24e5e7ba16a415ddba954de018c452a436fe4820b60bbbe55f8243c3749811c782cd223a177dfcf518a0fc2f8cf88dea3744",
+    "role": "user",
+    "created_at": "2026-03-12T18:57:08.792187",
+    "search_history": [
+      {
+        "query": "lips",
+        "clicked": "",
+        "timestamp": "2026-05-04T17:26:48.614137"
+      },
+      {
+        "query": "dove",
+        "clicked": "",
+        "timestamp": "2026-03-13T05:24:57.939046"
+      },
+      {
+        "query": "pears",
+        "clicked": "",
+        "timestamp": "2026-03-13T05:24:36.599391"
+      },
+      {
+        "query": "pears",
+        "clicked": "",
+        "timestamp": "2026-03-12T20:09:48.827478"
+      },
+      {
+        "query": "pears",
+        "clicked": "",
+        "timestamp": "2026-03-12T20:08:23.536578"
+      },
+      {
+        "query": "pears",
+        "clicked": "",
+        "timestamp": "2026-03-12T20:08:00.369344"
+      },
+      {
+        "query": "pears",
+        "clicked": "",
+        "timestamp": "2026-03-12T20:07:49.464213"
+      }
+    ],
+    "wishlist": [
+      "IND-COS-00001"
+    ]
+  },
+  {
+    "id": "user-1773322805695",
+    "name": "Raju jain",
+    "email": "raju123@gmail.com",
+    "password_hash": "scrypt:32768:8:1$oBIN0GeVLdQxyTzs$c19e3399a082cf5a838635baf885b0bcdcfd36ed26785d674167434a9855924cbf1d50bab48d8ac840cdf363cee826905f47b8c274d5583534d8f4a1623be2d3",
+    "role": "user",
+    "created_at": "2026-03-12T19:10:05.695057"
+  },
+  {
+    "id": "user-1773324637379",
+    "name": "sneha",
+    "email": "sneha@gmail.com",
+    "password_hash": "scrypt:32768:8:1$F09xrdBoveCrxYCQ$e34d177de50b11eff6f9a67cdeaadcd9aae4a9a5b4c8ee9bfe4c5444a446334f4981acc7ddae986dccfff8320f143202873fe7ce6879af55e53b942456442d4a",
+    "role": "user",
+    "created_at": "2026-03-12T19:40:37.379537",
+    "search_history": [
+      {
+        "query": "dove",
+        "clicked": "",
+        "timestamp": "2026-03-12T19:42:06.348714"
+      }
+    ],
+    "wishlist": [
+      "IND-COS-01001"
+    ]
+  },
+  {
+    "id": "user-1783237965778",
+    "name": "Mohan Kale",
+    "email": "mohan@gmail.com",
+    "password_hash": "scrypt:32768:8:1$hoqJq8tvlCYtEsQN$7b4c8685f625ed5478e9075808fe4607b07db8ce6c2af40f69a6439bc934bcb923f7b79c1f944eeeb18f18c701658a66228b7bbcfbb730267c148fb677656280",
+    "role": "user",
+    "created_at": "2026-07-05T13:22:45.778155",
+    "wishlist": [
+      "IND-COS-00095"
+    ]
+  }
+]

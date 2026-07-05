@@ -1,0 +1,17 @@
+
+======================================================================
+NAIVE BAYES RESULTS
+======================================================================
+
+Training Date: 2026-03-11 17:50:54
+
+MODEL TYPE: Gaussian Naive Bayes
+
+TEST SET PERFORMANCE:
+  Accuracy:  0.5733 (57.33%)
+  Precision: 0.5298
+  Recall:    0.5733
+  F1 Score:  0.5480
+
+Model saved at: models/naive_bayes.pkl
+======================================================================

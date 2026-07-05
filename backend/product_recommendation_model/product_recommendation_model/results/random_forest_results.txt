@@ -1,0 +1,22 @@
+
+======================================================================
+RANDOM FOREST RESULTS
+======================================================================
+
+Training Date: 2026-03-11 17:50:56
+
+HYPERPARAMETERS:
+  n_estimators: 300
+  min_samples_split: 10
+  max_depth: 30
+
+Cross-Validation F1 Score: 0.8178
+
+TEST SET PERFORMANCE:
+  Accuracy:  0.8467 (84.67%)
+  Precision: 0.8477
+  Recall:    0.8467
+  F1 Score:  0.8333
+
+Model saved at: models/random_forest.pkl
+======================================================================

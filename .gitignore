@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+backend/venv/
+
+# Environment files
+.env
+.env.*
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.turbo/
+frontend/.cache/
+
+# Data / models / notebooks
+backend/product_recommendation_model/**/*.csv
+backend/product_recommendation_model/**/*.npy
+backend/product_recommendation_model/**/*.pkl
+backend/product_recommendation_model/**/*.h5
+backend/product_recommendation_model/**/*.joblib
+backend/product_recommendation_model/**/*.model
+backend/product_recommendation_model/**/*.pt
+backend/product_recommendation_model/**/*.bin
+backend/product_recommendation_model/**/*.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
