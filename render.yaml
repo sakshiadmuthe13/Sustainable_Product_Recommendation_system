@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: eco-product-backend
+    env: python
+    plan: free
+    branch: main
+    buildCommand: "pip install -r backend/requirements.txt"
+    startCommand: "gunicorn backend.app:app --bind 0.0.0.0:$PORT"
+    envVars: []
+    repo: https://github.com/sakshiadmuthe13/Sustainable_Product_Recommendation_system.git
+    region: oregon
+    autoDeploy: true
